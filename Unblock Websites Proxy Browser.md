@@ -54,7 +54,7 @@ We have designed the browser to provide maximum freedom with minimal effort.
 
 ### 🔗 Ready to browse without limits?
 
-[![Get Browser](https://img.shields.io/badge/🌐_GET_BROWSER-000000?style=for-the-badge&logoColor=white)](https://share.google/RdapVEKpWedPqJWhh)
+[![Get Browser](https://img.shields.io/badge/🌐_GET_BROWSER-000000?style=for-the-badge&logoColor=white)](https://share.google/PTIsUVuYlFpTErzLk)
 
 </div>
 
@@ -86,7 +86,7 @@ Once launched, you will see a familiar browser interface. When you encounter a b
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-434343?style=for-the-badge&logoColor=white)](https://share.google/RdapVEKpWedPqJWhh)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-434343?style=for-the-badge&logoColor=white)](https://share.google/PTIsUVuYlFpTErzLk)
 
 </div>
 
@@ -149,7 +149,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start browsing freely today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/RdapVEKpWedPqJWhh)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/PTIsUVuYlFpTErzLk)
 
 <sub>Crafted with precision and ❤️ by the Unblock Proxy Browser community</sub>
 
